@@ -1,0 +1,130 @@
+/* ===== style.css ===== */
+
+
+.header {
+background: linear-gradient(135deg, #2563eb, #1e40af);
+color: #fff;
+text-align: center;
+padding: 60px 20px;
+}
+
+
+.header h1 {
+font-size: 2.5rem;
+font-weight: 700;
+}
+
+
+.header p {
+margin: 15px 0 25px;
+font-size: 1.1rem;
+}
+
+
+.btn {
+display: inline-block;
+background: #22c55e;
+color: #fff;
+padding: 12px 25px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: 600;
+transition: 0.3s;
+}
+
+
+.btn:hover {
+background: #16a34a;
+}
+
+
+section {
+max-width: 1000px;
+margin: 60px auto;
+padding: 0 20px;
+}
+
+
+section h2 {
+font-size: 2rem;
+margin-bottom: 20px;
+text-align: center;
+}
+
+
+.sobre p {
+max-width: 700px;
+margin: auto;
+text-align: center;
+font-size: 1.05rem;
+}
+
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 25px;
+}
+
+
+.card {
+background: #fff;
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+transition: 0.3s;
+}
+
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+
+.card h3 {
+margin-bottom: 10px;
+color: #2563eb;
+}
+
+
+.porque ul {
+list-style: none;
+max-width: 600px;
+margin: auto;
+}
+
+
+.porque li {
+background: #fff;
+margin-bottom: 12px;
+padding: 12px 18px;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+
+.contato {
+text-align: center;
+}
+
+
+.footer {
+background: #111827;
+color: #fff;
+text-align: center;
+padding: 20px;
+margin-top: 60px;
+font-size: 0.9rem;
+}
+
+
+@media (max-width: 600px) {
+.header h1 {
+font-size: 2rem;
+}
+
+
+section h2 {
+font-size: 1.6rem;
+}
+}
